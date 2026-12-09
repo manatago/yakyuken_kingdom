@@ -25,8 +25,7 @@
 - 大きな画像を扱う際は `godot/tools/install_all_assets.py` や `godot/tools/setup_assets.py` で生成されるテンポラリを `.gitignore` で管理し、誤ってバイナリをコミットしないようにします。
 
 <!-- AgentSkills Common Rules: BEGIN -->
-## AgentSkills Common Rules
-
-Before starting AgentSkills workflow work, read and follow `.agentskills/rules/AGENTS.base.md`.
-Use `::help` to display the available pseudo-commands and execution evidence.
+Read and follow `.agentskills/AGENTS.md` before project work.
+`::<name> [arguments]` means: use the AgentSkills skill of that name (`.agentskills/skills/<name>/SKILL.md`); if your tool has not loaded it, read that file before acting. Repository-specific .agents/rules.md is optional; do not create placeholders. Missing required references and unresolved conflicts block processing.
+Five names use a different folder: `::plan` is `.agentskills/skills/task-plan/SKILL.md`, `::review` is `.agentskills/skills/change-review/SKILL.md`, `::run` is `.agentskills/skills/run-task/SKILL.md`, `::status` is `.agentskills/skills/task-status/SKILL.md` and `::help` is `.agentskills/skills/kit-help/SKILL.md` (the folder names task-plan, change-review, run-task and task-status are accepted as aliases; write the short names in guidance). Use `::help` for the eight skills (plan, run, review, test, merge, ask, status, help); a removed name (for example `::impl`, `::fix`, `::check`, `::publish`, `::multi-run`, `::pr-review` or `::inspect`) gets its replacement from `::help` and is not run in its place. Preserve project-specific instructions.
 <!-- AgentSkills Common Rules: END -->

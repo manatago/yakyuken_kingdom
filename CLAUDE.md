@@ -223,7 +223,5 @@ This project uses Kiro-style specification workflow:
 - Story dialogue content: Japanese
 
 <!-- AgentSkills Claude Rules: BEGIN -->
-## AgentSkills Claude Rules
-
-Read and follow `.agentskills/rules/CLAUDE.base.md` together with the project-root `AGENTS.md`.
+Read and follow the project-root `AGENTS.md` and `.agentskills/AGENTS.md`. The entry files only route to the common and repository-specific rules.
 <!-- AgentSkills Claude Rules: END -->
